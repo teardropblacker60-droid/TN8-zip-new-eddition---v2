@@ -15,6 +15,6 @@ Go to the **[Releases](../../releases)** page to download the files for your dev
 2. Open Termux and run:
    ```bash
    termux-setup-storage
-   pkg install ~/storage/downloads/TN8-new-eddition.deb
+   dpkg -i ~/storage/downloads/TN8-new-eddition.deb
    ```
 3. Your extracted MIDI files will appear in `~/tn8_extracted/`.
